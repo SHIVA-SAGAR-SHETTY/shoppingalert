@@ -7,7 +7,7 @@
     "currentPrice": 11199.0,
     "currency": "₹",
     "onSale": true,
-    "lastChecked": "2026-11-28T02:17:20+00:00",
+    "lastChecked": "2026-11-28T18:40:01+00:00",
     "history": [
       {
         "t": "2026-07-18T11:10:34+00:00",
@@ -34,8 +34,7 @@
         "price": 11199
       }
     ],
-    "alertedAt_matches": null,
-    "lastAttempt": "2026-11-28T10:59:35+00:00"
+    "alertedAt_matches": null
   },
   "673e55f48713": {
     "title": "Asics NOVABLAST 5 ATC Outdoors For Men (Grey , 7)",
@@ -45,7 +44,7 @@
     "currentPrice": 11199.0,
     "currency": "₹",
     "onSale": true,
-    "lastChecked": "2026-11-28T02:17:23+00:00",
+    "lastChecked": "2026-11-28T18:40:04+00:00",
     "history": [
       {
         "t": "2026-07-18T11:10:38+00:00",
@@ -80,7 +79,6 @@
         "price": 11199
       }
     ],
-    "alertedAt_matches": null,
-    "lastAttempt": "2026-11-28T11:00:06+00:00"
+    "alertedAt_matches": null
   }
 }
